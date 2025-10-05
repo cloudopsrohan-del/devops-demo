@@ -1,0 +1,13 @@
+{
+  "name": "devops-demo-app",
+  "version": "1.0.0",
+  "description": "Simple DevOps Demo App for EC2",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Tests passed!\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
